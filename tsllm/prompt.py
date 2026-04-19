@@ -158,7 +158,7 @@ def build_similarity(datasets , task = 'blank_rorder', sport = '' ):
 Please select the correct sequence of events for steps {steps} from the four options below,
 {options[0]}{options[1]}{options[2]}{options[3]}
 '''         
-            reasoning_prompt += 'Without including any additional content, please return your answer directly in the format **X**, where X only contains the chosen option, such as **a**, **b**, **c**, or **d**.'
+            reasoning_prompt += 'Please return your answer directly in the format **X**, where X only contains the chosen option, such as **a**, **b**, **c**, or **d**.'
             print(chatgpt_sys_message)
             print(reasoning_prompt)
             print('Label' , ground_truth)
@@ -267,7 +267,7 @@ Please select the correct sequence of events for steps {steps} from the four opt
             if opt == 'w_cot':
                 reasoning_prompt += 'Please reason step by step mainly based on win probabilities. Return your answer in the format **X**, where X only contains the chosen option, such as **a**, **b**, **c**, or **d**.'
             else : 
-                reasoning_prompt += 'Without including any additional content, please return your answer directly in the format **X**, where X only contains the chosen option, such as **a**, **b**, **c**, or **d**.'
+                reasoning_prompt += 'Please return your answer directly in the format **X**, where X only contains the chosen option, such as **a**, **b**, **c**, or **d**.'
             
             print(series_len)
             print(chatgpt_sys_message)
@@ -365,7 +365,7 @@ Please select the correct sequence of events for steps {steps} from the four opt
                 if opt == 'w_cot':
                     reasoning_prompt += 'Please reason step by step mainly based on win probabilities. Return your answer in the format **X**, where X only contains the chosen option, such as **a**, **b**, **c**, or **d**.'
                 else : 
-                    reasoning_prompt += 'Without including any additional content, please return your answer directly in the format **X**, where X only contains the chosen option, such as **a**, **b**, **c**, or **d**.'
+                    reasoning_prompt += 'Please return your answer directly in the format **X**, where X only contains the chosen option, such as **a**, **b**, **c**, or **d**.'
                 print(chatgpt_sys_message)
                 print(reasoning_prompt)
                 print('Label' , ground_truth)
